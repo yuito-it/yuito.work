@@ -33,7 +33,7 @@ export function FriendLinks({ lang }: { lang: Locale }) {
   const t = (ja: string, en: string) => (lang === "ja" ? ja : en);
   const bannerPath = `${import.meta.env.BASE_URL}img/banner/`;
   const ownImage = new URL("img/banner/yuitopia_200x40.gif", __SITE_URL__).href;
-  const code = `<a href="${__SITE_URL__}"><img src="${ownImage}" alt="yuitopia" width="367" height="130" /></a>`;
+  const code = `<a href="${__SITE_URL__}"><img src="${ownImage}" alt="yuitopia" width="200" height="40" /></a>`;
   return (
     <section
       className="section friend-links"

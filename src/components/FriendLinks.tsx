@@ -24,6 +24,11 @@ const banners = [
     url: "https://drsb.f5.si/",
     image: "https://drsb.f5.si/img/banner.png",
   },
+  {
+    name: "IRUMI Portfolio",
+    url: "https://irumi.irumination.com",
+    image: "https://irumi.irumination.com/banner.png",
+  },
 ];
 const textLinks = [
   { name: "彩音のてきとーなさいと", url: "https://ayane0857.net/" },
@@ -104,7 +109,7 @@ export function FriendLinks({ lang }: { lang: Locale }) {
                 "To exchange links, please send your site name, URL, a short description (up to 50 characters), and an optional banner (88x31or200x40 recommended).",
               )}
             </p>
-            <a href="mailto:contact@yuito-it.jp">contact@yuito-it.jp ↗</a>
+            <a href="mailto:yuito@yuito-it.jp">contact@yuito-it.jp ↗</a>
           </div>
           <div>
             <a href={bannerPath + "yuitopia_200x40.gif"} download>

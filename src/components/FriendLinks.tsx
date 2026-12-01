@@ -32,8 +32,7 @@ const textLinks = [
 export function FriendLinks({ lang }: { lang: Locale }) {
   const t = (ja: string, en: string) => (lang === "ja" ? ja : en);
   const bannerPath = `${import.meta.env.BASE_URL}img/banner/`;
-  const ownImage = new URL("img/banner/yuitopia_367x130.gif", __SITE_URL__)
-    .href;
+  const ownImage = new URL("img/banner/yuitopia_200x40.gif", __SITE_URL__).href;
   const code = `<a href="${__SITE_URL__}"><img src="${ownImage}" alt="yuitopia" width="367" height="130" /></a>`;
   return (
     <section
@@ -101,26 +100,26 @@ export function FriendLinks({ lang }: { lang: Locale }) {
           <div>
             <p>
               {t(
-                "相互リンクをご希望の方は、サイト名・URL・紹介文（50文字以内）・バナー画像（任意、88×31推奨）を添えてご連絡ください。",
-                "To exchange links, please send your site name, URL, a short description (up to 50 characters), and an optional banner (88×31 recommended).",
+                "相互リンクをご希望の方は、サイト名・URL・紹介文（50文字以内）・バナー画像（任意、88x31もしくは200x40推奨）を添えてご連絡ください。",
+                "To exchange links, please send your site name, URL, a short description (up to 50 characters), and an optional banner (88x31or200x40 recommended).",
               )}
             </p>
             <a href="mailto:contact@yuito-it.jp">contact@yuito-it.jp ↗</a>
           </div>
           <div>
-            <a href={bannerPath + "yuitopia_367x130.gif"} download>
+            <a href={bannerPath + "yuitopia_200x40.gif"} download>
               <img
                 className="own-banner"
-                src={bannerPath + "yuitopia_367x130.gif"}
-                alt="yuitopia — 367×130"
+                src={bannerPath + "yuitopia_200x40.gif"}
+                alt="yuitopia — 200x40"
                 width="367"
                 height="130"
                 loading="lazy"
               />
             </a>
             <p>
-              <a href={bannerPath + "yuitopia_80x31.gif"} download>
-                {t("小さいバナー（80×31）", "Small banner (80×31)")} ↓
+              <a href={bannerPath + "yuitopia_200x40.gif"} download>
+                {t("小さいバナー（200x40）", "Small banner (200x40)")} ↓
               </a>
             </p>
             <pre>

@@ -29,6 +29,11 @@ const banners = [
     url: "https://irumi.irumination.com",
     image: "https://irumi.irumination.com/banner.png",
   },
+  {
+    name: "丼猫のウェブサイト",
+    image: "https://donneko.net/banner.png",
+    url: "https://donneko.net"
+  }
 ];
 const textLinks = [
   { name: "彩音のてきとーなさいと", url: "https://ayane0857.net/" },
